@@ -1,0 +1,237 @@
+import { StyleSheet } from "react-native";
+
+export default StyleSheet.create({
+  profileImage: {
+    width: 140,
+    height: 140,
+    borderRadius: 70,
+    resizeMode: "cover",
+    alignSelf: "center",
+    marginTop: 0,
+    borderWidth: 3,
+    borderColor: "#fff",
+
+    // elevation for Android
+    elevation: 6,
+  },
+  heroInline: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "flex-start",
+    gap: 12,
+  },
+  profileImageInline: {
+    width: 120,
+    height: 120,
+    borderRadius: 60,
+    resizeMode: "cover",
+    marginRight: 16,
+    borderWidth: 2,
+    borderColor: "#fff",
+  },
+  heroTextInline: {
+    flex: 1,
+    justifyContent: "center",
+    paddingVertical: 6,
+  },
+  heroBand: {
+    paddingVertical: 36,
+    paddingHorizontal: 20,
+    alignItems: "flex-start",
+    justifyContent: "center",
+    backgroundColor: "#A1CEDC",
+  },
+  section: {
+    marginVertical: 12,
+    paddingVertical: 10,
+    paddingHorizontal: 32,
+    maxWidth: 1200,
+    alignSelf: "center",
+    backgroundColor: "transparent",
+  },
+  welcomeSection: {
+    alignItems: "center",
+    justifyContent: "center",
+    paddingVertical: 24,
+    backgroundColor: "transparent",
+  },
+  welcomeTitle: {
+    fontSize: 22,
+    fontWeight: "700",
+    alignSelf: "stretch",
+    marginBottom: 8,
+  },
+  // hero / main name
+  heroName: {
+    fontSize: 28,
+    fontWeight: "800",
+    textAlign: "center",
+    marginTop: 12,
+  },
+  heroSubtitle: {
+    fontSize: 15,
+    color: "#475569",
+    textAlign: "left",
+    marginTop: 6,
+    lineHeight: 20,
+  },
+  page: {
+    flex: 1,
+    backgroundColor: "#f6f8fb",
+    paddingBottom: 40,
+  },
+  heroContainer: {
+    alignItems: "center",
+    paddingVertical: 28,
+  },
+  ctaRow: {
+    flexDirection: "row",
+    gap: 12,
+    marginTop: 14,
+  },
+  ctaPrimary: {
+    backgroundColor: "#0a7ea4",
+    paddingHorizontal: 14,
+    paddingVertical: 10,
+    borderRadius: 8,
+  },
+  ctaSecondary: {
+    backgroundColor: "transparent",
+    paddingHorizontal: 14,
+    paddingVertical: 10,
+    borderRadius: 8,
+  },
+  ctaText: {
+    color: "#fff",
+    fontWeight: "700",
+  },
+  ctaTextSecondary: {
+    color: "#0a7ea4",
+    fontWeight: "700",
+  },
+  socialsRow: {
+    flexDirection: "row",
+    gap: 12,
+    marginTop: 8,
+    alignItems: "center",
+  },
+  socialButton: {
+    width: 44,
+    height: 44,
+    borderRadius: 22,
+    backgroundColor: "#fff",
+    alignItems: "center",
+    justifyContent: "center",
+    borderWidth: 1,
+    borderColor: "rgba(16,24,40,0.06)",
+  },
+  socialInitials: {
+    fontSize: 12,
+    fontWeight: "700",
+    color: "#0a7ea4",
+  },
+  socialIcon: {
+    width: 20,
+    height: 20,
+    resizeMode: "contain",
+  },
+  skillsContainer: {
+    flexDirection: "row",
+    flexWrap: "wrap",
+    gap: 8,
+    marginTop: 8,
+  },
+  skillBadge: {
+    paddingHorizontal: 12,
+    paddingVertical: 6,
+    borderRadius: 16,
+    backgroundColor: "#e0f7fa",
+  },
+
+  /* Projects */
+  projectsList: {
+    marginTop: 12,
+    paddingHorizontal: 0,
+    gap: 12,
+    alignSelf: "stretch",
+  },
+  projectItem: {
+    paddingVertical: 22,
+    paddingHorizontal: 24,
+    marginBottom: 16,
+    backgroundColor: "#ffffff",
+    borderRadius: 12,
+    borderWidth: 0,
+    shadowOpacity: 0.03,
+    shadowRadius: 8,
+    elevation: 2,
+    alignSelf: "stretch",
+    minHeight: 100,
+  },
+  projectTitle: {
+    fontSize: 18,
+    marginBottom: 6,
+    fontWeight: "700",
+    color: "#0f172a",
+  },
+  projectDescription: {
+    fontSize: 14,
+    marginBottom: 12,
+    color: "#475569",
+    lineHeight: 20,
+  },
+  actionButton: {
+    alignSelf: "flex-start",
+    marginTop: 8,
+    paddingHorizontal: 12,
+    paddingVertical: 8,
+    borderRadius: 8,
+    backgroundColor: "#0a7ea4",
+  },
+  actionButtonText: {
+    color: "#fff",
+    fontWeight: "700",
+    fontSize: 14,
+  },
+  projectMetaRow: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "center",
+    gap: 8,
+  },
+  repoUrl: {
+    fontSize: 12,
+    color: "#64748b",
+    flex: 1,
+    marginRight: 8,
+  },
+  divider: {
+    height: 1,
+    backgroundColor: "rgba(16,24,40,0.06)",
+    marginTop: 10,
+    marginBottom: 10,
+  },
+
+  link: {
+    color: "#0a7ea4",
+    fontWeight: "600",
+  },
+  techRow: {
+    flexDirection: "row",
+    flexWrap: "wrap",
+    gap: 10,
+    marginTop: 10,
+  },
+  techBadge: {
+    paddingHorizontal: 8,
+    paddingVertical: 6,
+    borderRadius: 6,
+    borderWidth: 1,
+    borderColor: "rgba(16,24,40,0.06)",
+    backgroundColor: "transparent",
+  },
+  techBadgeText: {
+    fontSize: 13,
+    color: "#0f172a",
+  },
+});
